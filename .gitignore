@@ -1,0 +1,13 @@
+# Ignore local temporary test files
+*.o
+*.a
+*.so
+*.swp
+*~
+.DS_Store
+
+# Ignore generated images and tarballs
+*.wic
+*.ext4
+*.tar.gz
+*.sh
